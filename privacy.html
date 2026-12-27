@@ -3,72 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy policy — ornament CC</title>
-<meta name="description" content="How ornament CC uses Google user data">
+<title>Privacy and data policy — ornament CC</title>
+<meta name="description" content="What data ornament CC accesses, how it is used, stored, shared, protected and deleted">
 <link rel="icon" href="icon.png">
 <style>
 body{font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:680px;margin:0 auto;padding:48px 20px;color:#1d1d1f;background:#fff}
-h1{font-size:30px;line-height:1.2;margin:16px 0 8px}h2{font-size:20px;margin:36px 0 6px}img{width:72px;height:72px;border-radius:16px}
-a{color:#0a66d6}.muted{color:#6e6e73;font-size:15px}hr{border:0;border-top:1px solid #d2d2d7;margin:48px 0}
+h1{font-size:30px;line-height:1.2;margin:16px 0 8px}h2{font-size:20px;margin:36px 0 6px}
+a{color:#0a66d6}li{margin:6px 0}.muted{color:#6e6e73;font-size:15px}hr{border:0;border-top:1px solid #d2d2d7;margin:48px 0}
 @media(prefers-color-scheme:dark){body{background:#1c1c1e;color:#f2f2f4}a{color:#5aa2ff}.muted{color:#a1a1a6}hr{border-color:#3a3a3c}}
 </style>
 </head>
 <body>
-<p><a href="index.html">ornament CC</a></p>
-<h1>Privacy policy</h1>
+<p><a href="index.html">ornament CC</a> · <a href="#ru">По-русски</a></p>
+<h1>Privacy and data policy</h1>
 <p class="muted">Last updated: December 27, 2026</p>
-<p>This policy describes how the ornament CC app for macOS uses Google user data.</p>
-<h2>What the app accesses</h2>
+<p>This policy covers ornament CC, an app for macOS made by ornament studios (“the developer”). It explains what data the app accesses, how the data is used, stored, shared and protected, and how to delete it.</p>
+<p>In short: your work is kept on your Macs and in your own Google Drive. The developer has no server and does not receive your files, API keys, email address or Google sign-in. The app has no advertising and no analytics.</p>
+
+<h2>1. Google data the app accesses</h2>
+<p>You sign in on Google’s own page in your browser. The app never sees your Google password. It asks for two permissions:</p>
 <ul>
-<li>Files and folders that the app itself created in your Google Drive (the <code>drive.file</code> permission). It has no access to your other files.</li>
-<li>The app’s own hidden folder in your Google Drive (the <code>drive.appdata</code> permission). Other apps cannot read it.</li>
-<li>Your Google account email address and the used and total Drive storage, to show them in Settings.</li>
+<li><code>drive.file</code>: files and folders in your Google Drive that the app created itself. The app cannot see your other files.</li>
+<li><code>drive.appdata</code>: the app’s own hidden folder in your Google Drive. Other apps cannot read it.</li>
 </ul>
-<h2>How the data is used</h2>
-<p>Only to sync your library between your Macs: to upload, download, update and move to the trash the files in the “ornament CC” folder, and to keep your app settings and the API keys you entered in the hidden folder, so that they come to your other Macs when you sign in.</p>
-<h2>Where the data is stored</h2>
-<p>On your Macs and in your own Google Drive. The developer has no server and does not receive your files, your email address or your sign-in. The sign-in token is stored on your Mac, encrypted with a key from the macOS Keychain. The app has no analytics and no advertising.</p>
-<p>API keys are encrypted on your Mac with a key from the macOS Keychain. Their copy in the hidden folder of your Google Drive is protected by your Google account and has no separate password: anyone who can sign in to your Google account could obtain it.</p>
-<h2>Sharing</h2>
-<p>The app does not sell Google user data or give it to the developer or advertisers. When you start a generation or another AI action, or an assistant you connected (such as Claude) does it for you, the app sends the prompt and the files you chose for it to the AI service you connected with your own key. This can include a file that reached this Mac through Google Drive. A connected assistant can also see your projects and previews of files. The policies of those services then apply.</p>
-<p>ornament CC’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is not used by the developer to train AI models.</p>
-<h2>How to stop access and delete the data</h2>
+<p>With these permissions the app also reads your Google account email address and your used and total Drive storage.</p>
+
+<h2>2. How Google data is used</h2>
 <ul>
-<li>In the app: Settings → Library → Cloud → Sign out. This deletes the sign-in token from that Mac, and also the API keys if their copy is in your Google Drive.</li>
-<li>In Google: remove ornament CC at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. This stops access on all Macs.</li>
-<li>To delete the cloud copy, first disconnect the library in the app on every Mac, then delete the “ornament CC” folder in Google Drive.</li>
-<li>To delete the hidden folder with settings and API keys: Google Drive → Settings → Manage apps → ornament CC → Options → Delete hidden app data.</li>
+<li><b>Files in the “ornament CC” folder</b> (projects, images, video, audio, storyboards, boards, plans and their previews): to keep a copy of your library and sync it between your Macs. The app uploads, downloads, updates and moves these files to the trash.</li>
+<li><b>The hidden folder</b> (app settings and the API keys you entered): to set up the app on your other Macs when you sign in there.</li>
+<li><b>Email address and storage</b>: to show which account is connected and how much space is left, and to keep the keys of different accounts apart.</li>
 </ul>
-<h2>Contact</h2>
-<p>Write to the address shown for ornament CC on the Google sign-in page. If this policy changes, the new version will appear on this page.</p>
+<p>Google data is used only for these features and for the actions you start yourself (section 4). It is not used for advertising, for profiling, or to assess creditworthiness.</p>
+
+<h2>3. Where data is stored and how it is protected</h2>
+<ul>
+<li><b>Google sign-in token and API keys on your Mac</b> are encrypted with a key kept in the macOS Keychain.</li>
+<li><b>The copy of your API keys in Google Drive</b> is in the hidden folder. It is protected by your Google account, and the app does not add a password or encryption of its own. Anyone who can sign in to your Google account could obtain the keys, so turn on 2-Step Verification. If you suspect that someone else had access, replace the keys at the services that issued them.</li>
+<li><b>Library files</b> are ordinary files on your Mac and in your Google Drive. The app does not encrypt them separately. To protect them on the Mac or an external drive, use macOS encryption (FileVault or an encrypted drive).</li>
+<li><b>In transit</b>, data between the app and Google, and between the app and the AI services, is sent over HTTPS.</li>
+</ul>
+<p>No one at ornament studios can read your data, because it is never sent to the developer. The developer would see something only if you sent it yourself, for example in a support email.</p>
+
+<h2>4. When data is sent to other services</h2>
+<p>The developer does not sell data or give it to advertisers or data brokers. Data leaves your Macs and your Google Drive only in these cases:</p>
+<ul>
+<li><b>AI services you connected with your own key</b> (apimart, ElevenLabs, Higgsfield). When you start a generation or another AI action, the app sends the prompt, the settings and the files or text used for it. This can include a file that reached this Mac through Google Drive.</li>
+<li><b>An assistant you connected</b> (for example, Claude). It can see your projects, prompts and previews of files, and can start generations for you. It cannot read your API keys through the app.</li>
+<li><b>Idea search and links to posts.</b> Your search words, the names of authors you follow and the links you add go to the networks and services you use for this: YouTube, Instagram, TikTok, Telegram, VK, Reddit, Apify and others whose links you open.</li>
+<li><b>Exchange rates</b> are requested from the National Bank of the Kyrgyz Republic and open.er-api.com. None of your data is included in the request.</li>
+</ul>
+<p>Each API key is sent only to the service that issued it. What a service does with the data it receives, including whether it uses the data to train its models, is set by that service’s own policy. Read it before sending personal or confidential material.</p>
+
+<h2>5. Limited Use and AI training</h2>
+<p>The use of information received from Google Workspace scopes will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google User Data Policy</a>, including the Limited Use requirements.</p>
+<p>Data obtained through Google Workspace APIs is not used by the developer or by the app to develop, improve or train generalized or non-personalized AI or machine learning models.</p>
+
+<h2>6. YouTube</h2>
+<p>Idea search uses YouTube API Services with the YouTube key you entered. By using these features you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google’s handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>The app receives only public information: titles, descriptions, authors, view and like counts, comments and cover images. It has no access to your YouTube account. The results are saved in your library, and so also in its copy in Google Drive.</p>
+<p>YouTube information is not kept longer than 30 days without an update. After about 25 days the app requests it again. What YouTube no longer shows, or what could not be updated within 30 days, is deleted. For a video you saved, only the link and your own notes, including the AI breakdown you requested, stay. If the app was closed or could not reach YouTube at that time, this happens the next time it connects.</p>
+<p>The Outlier and ER figures are calculated by ornament CC from public counts. They are not YouTube data.</p>
+<p>Videos and posts play in the players of YouTube and other networks. These players, and the pages of networks you sign in to inside the app, may store cookies on your Mac under their own policies.</p>
+
+<h2>7. How long data is kept</h2>
+<ul>
+<li><b>Your library, settings and API keys</b> are kept until you delete them.</li>
+<li><b>Files deleted through sync</b> go to the Google Drive trash. Google deletes them permanently after 30 days.</li>
+<li><b>Originals downloaded only for viewing</b> are removed from the Mac automatically, usually after 7 days without use. Small previews stay in the app’s own folder on the Mac.</li>
+<li><b>The developer</b> keeps no copy of your data, so there is nothing to delete on the developer’s side.</li>
+</ul>
+
+<h2>8. How to stop access and delete data</h2>
+<ul>
+<li><b>Sign out on one Mac:</b> Settings → Library → Sign out. The sign-in token is deleted from this Mac, and so are the API keys whose copy is in your Google Drive. The library files stay on the Mac.</li>
+<li><b>Stop access on all Macs:</b> remove ornament CC at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. This does not delete the files.</li>
+<li><b>Delete the API keys and settings from Google Drive:</b> Google Drive → Settings → Manage apps → ornament CC → Options → delete the app’s hidden data. Sign out on your Macs first, or the app will save them again.</li>
+<li><b>Delete one key:</b> remove it in the app’s settings. It is then removed from the hidden folder and from your other Macs.</li>
+<li><b>Delete the cloud copy of the library:</b> disconnect the library in the app on every Mac, then delete the “ornament CC” folder in Google Drive and empty the trash.</li>
+<li><b>Delete the library from a Mac:</b> delete the library folder in Finder.</li>
+</ul>
+<p>Your files are kept in ordinary formats, so you can copy them from the library folder or from Google Drive at any time.</p>
+
+<h2>9. Children</h2>
+<p>The app is not intended for children under 13.</p>
+
+<h2>10. Changes and incidents</h2>
+<p>The current version of this policy is always on this page, with its date at the top. If the app needs to use Google data in a new way, it will tell you and ask for your consent first. If the developer learns of unauthorized access to user data, the developer will report it to Google and publish a notice on this site.</p>
+
+<h2>11. Contact</h2>
+<p>For questions, complaints or help with deleting data, write to the developer’s email address. Google shows it on the sign-in page when you click the name ornament CC.</p>
+
 <hr>
-<div lang="ru">
-<h1>Политика конфиденциальности</h1>
+<div lang="ru" id="ru">
+<h1>Политика конфиденциальности и обработки данных</h1>
 <p class="muted">Обновлено 27 декабря 2026 года</p>
-<p>Здесь описано, как приложение ornament CC для macOS использует данные Google.</p>
-<h2>К чему есть доступ</h2>
+<p>Эта политика относится к ornament CC, приложению для macOS от ornament studios (далее «разработчик»). Здесь описано, к каким данным приложение получает доступ, как их использует, хранит, передаёт и защищает и как их удалить.</p>
+<p>Коротко: ваши работы хранятся на ваших Mac и на вашем Google Диске. У разработчика нет сервера, и он не получает ваши файлы, ключи API, адрес почты и данные входа в Google. Рекламы и аналитики в приложении нет.</p>
+
+<h2>1. К каким данным Google есть доступ</h2>
+<p>Вы входите на странице самого Google в своём браузере. Пароль от Google приложение не видит. Оно запрашивает два разрешения:</p>
 <ul>
-<li>К файлам и папкам, которые приложение само создало на вашем Google Диске (разрешение <code>drive.file</code>). Другие ваши файлы ему недоступны.</li>
-<li>К собственной скрытой папке приложения на вашем Google Диске (разрешение <code>drive.appdata</code>). Другие приложения её не читают.</li>
-<li>К адресу почты вашего аккаунта Google и объёму занятого и общего места на Диске, чтобы показать их в настройках.</li>
+<li><code>drive.file</code>: файлы и папки на вашем Google Диске, которые приложение создало само. Другие ваши файлы ему недоступны.</li>
+<li><code>drive.appdata</code>: собственная скрытая папка приложения на вашем Google Диске. Другие приложения не могут её прочитать.</li>
 </ul>
-<h2>Как используются данные</h2>
-<p>Только для синхронизации библиотеки между вашими Mac: приложение загружает, скачивает, обновляет и перемещает в корзину файлы в папке «ornament CC», а в скрытой папке хранит настройки приложения и введённые вами ключи API, чтобы они пришли на другие ваши Mac после входа.</p>
-<h2>Где хранятся данные</h2>
-<p>На ваших Mac и на вашем Google Диске. У разработчика нет сервера, и он не получает ваши файлы, адрес почты и данные входа. Токен входа хранится на вашем Mac и зашифрован ключом из Связки ключей macOS. Аналитики и рекламы в приложении нет.</p>
-<p>На Mac ключи API зашифрованы ключом из Связки ключей macOS. Их копия в скрытой папке на Google Диске защищена вашим аккаунтом Google, отдельного пароля у неё нет: её сможет получить тот, кто войдёт в ваш аккаунт Google.</p>
-<h2>Передача другим</h2>
-<p>Приложение не продаёт данные Google и не передаёт их разработчику или рекламодателям. Когда вы запускаете генерацию или другое действие с ИИ либо это делает подключённый вами помощник (например, Claude), приложение отправляет промпт и выбранные вами файлы в тот сервис ИИ, который вы подключили своим ключом. Среди них может быть и файл, попавший на этот Mac через Google Диск. Подключённый помощник также может видеть ваши проекты и превью файлов. Дальше действуют политики этих сервисов.</p>
-<p>Использование данных, полученных через API Google, соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy">правилам Google API Services User Data Policy</a>, включая требования Limited Use. Разработчик не использует данные Google для обучения моделей ИИ.</p>
-<h2>Как закрыть доступ и удалить данные</h2>
+<p>С этими разрешениями приложение также узнаёт адрес почты вашего аккаунта Google и объём занятого и общего места на Диске.</p>
+
+<h2>2. Как используются данные Google</h2>
 <ul>
-<li>В приложении: «Настройки → Библиотека → Облако → Выйти». С этого Mac удаляются токен входа и ключи API, если их копия есть на вашем Google Диске.</li>
-<li>В Google: удалите ornament CC на странице <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Доступ закроется на всех Mac.</li>
-<li>Чтобы удалить копию в облаке, сначала отключите библиотеку в приложении на каждом Mac, а затем удалите папку «ornament CC» на Google Диске.</li>
-<li>Чтобы удалить скрытую папку с настройками и ключами API: Google Диск → Настройки → Управление приложениями → ornament CC → Параметры → Удалить скрытые данные приложения.</li>
+<li><b>Файлы в папке «ornament CC»</b> (проекты, изображения, видео, звук, раскадровки, доски, планы и их превью): чтобы хранить копию библиотеки и синхронизировать её между вашими Mac. Приложение загружает, скачивает, обновляет эти файлы и перемещает их в корзину.</li>
+<li><b>Скрытая папка</b> (настройки приложения и введённые вами ключи API): чтобы настроить приложение на других ваших Mac, когда вы на них войдёте.</li>
+<li><b>Адрес почты и место на Диске</b>: чтобы показать, какой аккаунт подключён и сколько места осталось, и не смешивать ключи разных аккаунтов.</li>
 </ul>
-<h2>Связь</h2>
-<p>Пишите на адрес, указанный для ornament CC на странице входа Google. Если политика изменится, новая версия появится на этой странице.</p>
+<p>Данные Google используются только для этих функций и для действий, которые вы запускаете сами (раздел 4). Они не используются для рекламы, составления профилей и оценки кредитоспособности.</p>
+
+<h2>3. Где хранятся данные и как они защищены</h2>
+<ul>
+<li><b>Токен входа в Google и ключи API на Mac</b> зашифрованы ключом, который хранится в Связке ключей macOS.</li>
+<li><b>Копия ключей API на Google Диске</b> лежит в скрытой папке. Её защищает ваш аккаунт Google, своего пароля или шифрования приложение не добавляет. Тот, кто сможет войти в ваш аккаунт Google, сможет получить и ключи, поэтому включите двухэтапную аутентификацию. Если вы подозреваете, что доступ был у кого-то ещё, замените ключи в сервисах, которые их выдали.</li>
+<li><b>Файлы библиотеки</b> — обычные файлы на вашем Mac и на Google Диске. Отдельно приложение их не шифрует. Чтобы защитить их на Mac или внешнем диске, используйте шифрование macOS (FileVault или зашифрованный диск).</li>
+<li><b>При передаче</b> между приложением и Google, а также между приложением и сервисами ИИ данные идут по HTTPS.</li>
+</ul>
+<p>Никто в ornament studios не может прочитать ваши данные, потому что разработчику они не отправляются. Он увидит только то, что вы пришлёте сами, например в письме в поддержку.</p>
+
+<h2>4. Когда данные передаются другим сервисам</h2>
+<p>Разработчик не продаёт данные и не передаёт их рекламодателям и брокерам данных. Данные уходят с ваших Mac и Google Диска только в этих случаях:</p>
+<ul>
+<li><b>Сервисы ИИ, которые вы подключили своим ключом</b> (apimart, ElevenLabs, Higgsfield). Когда вы запускаете генерацию или другое действие с ИИ, приложение отправляет промпт, параметры и нужные для этого файлы или текст. Среди них может быть и файл, попавший на этот Mac через Google Диск.</li>
+<li><b>Помощник, которого вы подключили</b> (например, Claude). Он может видеть ваши проекты, промпты и превью файлов и запускать для вас генерации. Прочитать ключи API через приложение он не может.</li>
+<li><b>Поиск идей и ссылки на публикации.</b> Поисковые слова, имена авторов, за которыми вы следите, и добавленные ссылки отправляются в те сети и сервисы, которыми вы для этого пользуетесь: YouTube, Instagram, TikTok, Telegram, VK, Reddit, Apify и другие, чьи ссылки вы открываете.</li>
+<li><b>Курсы валют</b> приложение запрашивает у Национального банка Кыргызской Республики и open.er-api.com. Ваших данных в этих запросах нет.</li>
+</ul>
+<p>Каждый ключ API отправляется только в тот сервис, который его выдал. Что сервис делает с полученными данными, в том числе обучает ли на них свои модели, определяет его собственная политика. Прочитайте её, прежде чем отправлять личные или конфиденциальные материалы.</p>
+
+<h2>5. Ограниченное использование и обучение ИИ</h2>
+<p>Использование информации, полученной через разрешения Google Workspace, соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy">правилам Google в отношении данных пользователей</a>, включая требования ограниченного использования (Limited Use).</p>
+<p>Ни разработчик, ни приложение не используют данные, полученные через API Google Workspace, для разработки, улучшения или обучения общих, не персонализированных моделей ИИ и машинного обучения.</p>
+
+<h2>6. YouTube</h2>
+<p>Поиск идей использует сервисы YouTube API с ключом YouTube, который вы ввели. Пользуясь этими функциями, вы соглашаетесь с <a href="https://www.youtube.com/t/terms">Условиями использования YouTube</a>. Как Google обращается с данными, описано в <a href="https://policies.google.com/privacy">Политике конфиденциальности Google</a>.</p>
+<p>Приложение получает только общедоступные сведения: названия, описания, авторов, число просмотров и лайков, комментарии и обложки. Доступа к вашему аккаунту YouTube у него нет. Результаты сохраняются в вашей библиотеке, а значит, и в её копии на Google Диске.</p>
+<p>Сведения из YouTube не хранятся дольше 30 дней без обновления. Примерно через 25 дней приложение запрашивает их заново. То, чего на YouTube больше нет или что не удалось обновить за 30 дней, удаляется. От сохранённого видео остаются только ссылка и ваши собственные записи, включая разбор ИИ, который вы запросили. Если в это время приложение было закрыто или не могло связаться с YouTube, это произойдёт при следующем подключении.</p>
+<p>Показатели Outlier и ER рассчитывает ornament CC по общедоступным числам. Это не данные YouTube.</p>
+<p>Видео и публикации открываются в плеерах YouTube и других сетей. Эти плееры и страницы сетей, в которые вы входите внутри приложения, могут сохранять на вашем Mac файлы cookie по собственным правилам.</p>
+
+<h2>7. Сколько хранятся данные</h2>
+<ul>
+<li><b>Библиотека, настройки и ключи API</b> хранятся, пока вы их не удалите.</li>
+<li><b>Файлы, удалённые при синхронизации,</b> попадают в корзину Google Диска. Через 30 дней Google удаляет их навсегда.</li>
+<li><b>Оригиналы, скачанные только для просмотра,</b> удаляются с Mac автоматически, обычно через 7 дней без использования. Небольшие превью остаются в служебной папке приложения на Mac.</li>
+<li><b>У разработчика</b> копии ваших данных нет, поэтому удалять на его стороне нечего.</li>
+</ul>
+
+<h2>8. Как закрыть доступ и удалить данные</h2>
+<ul>
+<li><b>Выйти на одном Mac:</b> «Настройки → Библиотека → Выйти». С этого Mac удаляются токен входа и те ключи API, копия которых есть на вашем Google Диске. Файлы библиотеки на Mac остаются.</li>
+<li><b>Закрыть доступ на всех Mac:</b> удалите ornament CC на странице <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Файлы при этом не удаляются.</li>
+<li><b>Удалить ключи API и настройки с Google Диска:</b> Google Диск → «Настройки» → «Управление приложениями» → ornament CC → «Действия» → «Удалить данные приложения». Сначала выйдите из аккаунта на своих Mac, иначе приложение сохранит их снова.</li>
+<li><b>Удалить один ключ:</b> удалите его в настройках приложения. После этого он исчезнет из скрытой папки и с других ваших Mac.</li>
+<li><b>Удалить облачную копию библиотеки:</b> отключите библиотеку от облака в приложении на каждом Mac, затем удалите папку «ornament CC» на Google Диске и очистите корзину.</li>
+<li><b>Удалить библиотеку с Mac:</b> удалите её папку в Finder.</li>
+</ul>
+<p>Файлы хранятся в обычных форматах, поэтому вы в любой момент можете скопировать их из папки библиотеки или с Google Диска.</p>
+
+<h2>9. Дети</h2>
+<p>Приложение не предназначено для детей младше 13 лет.</p>
+
+<h2>10. Изменения и инциденты</h2>
+<p>Действующая версия политики всегда находится на этой странице, дата указана вверху. Если приложению понадобится использовать данные Google по-новому, оно сначала сообщит об этом и попросит вашего согласия. Если разработчик узнает о несанкционированном доступе к данным пользователей, он сообщит об этом Google и опубликует уведомление на этом сайте.</p>
+
+<h2>11. Связь</h2>
+<p>С вопросами, жалобами или просьбой помочь с удалением данных пишите на почту разработчика. Google показывает её на странице входа, если нажать на название ornament CC.</p>
 </div>
 </body>
 </html>
