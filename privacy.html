@@ -21,20 +21,23 @@ a{color:#0a66d6}.muted{color:#6e6e73;font-size:15px}hr{border:0;border-top:1px s
 <h2>What the app accesses</h2>
 <ul>
 <li>Files and folders that the app itself created in your Google Drive (the <code>drive.file</code> permission). It has no access to your other files.</li>
+<li>The app’s own hidden folder in your Google Drive (the <code>drive.appdata</code> permission). Other apps cannot read it.</li>
 <li>Your Google account email address and the used and total Drive storage, to show them in Settings.</li>
 </ul>
 <h2>How the data is used</h2>
-<p>Only to sync your library between your Macs: to upload, download, update and move to the trash the files in the “ornament CC” folder.</p>
+<p>Only to sync your library between your Macs: to upload, download, update and move to the trash the files in the “ornament CC” folder, and to keep your app settings and the API keys you entered in the hidden folder, so that they come to your other Macs when you sign in.</p>
 <h2>Where the data is stored</h2>
 <p>On your Macs and in your own Google Drive. The developer has no server and does not receive your files, your email address or your sign-in. The sign-in token is stored on your Mac, encrypted with a key from the macOS Keychain. The app has no analytics and no advertising.</p>
+<p>API keys are encrypted on your Mac with a key from the macOS Keychain. Their copy in the hidden folder of your Google Drive is protected by your Google account and has no separate password: anyone who can sign in to your Google account could obtain it.</p>
 <h2>Sharing</h2>
 <p>The app does not sell Google user data or give it to the developer or advertisers. When you start a generation or another AI action, or an assistant you connected (such as Claude) does it for you, the app sends the prompt and the files you chose for it to the AI service you connected with your own key. This can include a file that reached this Mac through Google Drive. A connected assistant can also see your projects and previews of files. The policies of those services then apply.</p>
 <p>ornament CC’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is not used by the developer to train AI models.</p>
 <h2>How to stop access and delete the data</h2>
 <ul>
-<li>In the app: Settings → Library → Cloud → Sign out. This deletes the sign-in token from that Mac.</li>
+<li>In the app: Settings → Library → Cloud → Sign out. This deletes the sign-in token from that Mac, and also the API keys if their copy is in your Google Drive.</li>
 <li>In Google: remove ornament CC at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. This stops access on all Macs.</li>
 <li>To delete the cloud copy, first disconnect the library in the app on every Mac, then delete the “ornament CC” folder in Google Drive.</li>
+<li>To delete the hidden folder with settings and API keys: Google Drive → Settings → Manage apps → ornament CC → Options → Delete hidden app data.</li>
 </ul>
 <h2>Contact</h2>
 <p>Write to the address shown for ornament CC on the Google sign-in page. If this policy changes, the new version will appear on this page.</p>
@@ -46,20 +49,23 @@ a{color:#0a66d6}.muted{color:#6e6e73;font-size:15px}hr{border:0;border-top:1px s
 <h2>К чему есть доступ</h2>
 <ul>
 <li>К файлам и папкам, которые приложение само создало на вашем Google Диске (разрешение <code>drive.file</code>). Другие ваши файлы ему недоступны.</li>
+<li>К собственной скрытой папке приложения на вашем Google Диске (разрешение <code>drive.appdata</code>). Другие приложения её не читают.</li>
 <li>К адресу почты вашего аккаунта Google и объёму занятого и общего места на Диске, чтобы показать их в настройках.</li>
 </ul>
 <h2>Как используются данные</h2>
-<p>Только для синхронизации библиотеки между вашими Mac: приложение загружает, скачивает, обновляет и перемещает в корзину файлы в папке «ornament CC».</p>
+<p>Только для синхронизации библиотеки между вашими Mac: приложение загружает, скачивает, обновляет и перемещает в корзину файлы в папке «ornament CC», а в скрытой папке хранит настройки приложения и введённые вами ключи API, чтобы они пришли на другие ваши Mac после входа.</p>
 <h2>Где хранятся данные</h2>
 <p>На ваших Mac и на вашем Google Диске. У разработчика нет сервера, и он не получает ваши файлы, адрес почты и данные входа. Токен входа хранится на вашем Mac и зашифрован ключом из Связки ключей macOS. Аналитики и рекламы в приложении нет.</p>
+<p>На Mac ключи API зашифрованы ключом из Связки ключей macOS. Их копия в скрытой папке на Google Диске защищена вашим аккаунтом Google, отдельного пароля у неё нет: её сможет получить тот, кто войдёт в ваш аккаунт Google.</p>
 <h2>Передача другим</h2>
 <p>Приложение не продаёт данные Google и не передаёт их разработчику или рекламодателям. Когда вы запускаете генерацию или другое действие с ИИ либо это делает подключённый вами помощник (например, Claude), приложение отправляет промпт и выбранные вами файлы в тот сервис ИИ, который вы подключили своим ключом. Среди них может быть и файл, попавший на этот Mac через Google Диск. Подключённый помощник также может видеть ваши проекты и превью файлов. Дальше действуют политики этих сервисов.</p>
 <p>Использование данных, полученных через API Google, соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy">правилам Google API Services User Data Policy</a>, включая требования Limited Use. Разработчик не использует данные Google для обучения моделей ИИ.</p>
 <h2>Как закрыть доступ и удалить данные</h2>
 <ul>
-<li>В приложении: «Настройки → Библиотека → Облако → Выйти». Токен входа удаляется с этого Mac.</li>
+<li>В приложении: «Настройки → Библиотека → Облако → Выйти». С этого Mac удаляются токен входа и ключи API, если их копия есть на вашем Google Диске.</li>
 <li>В Google: удалите ornament CC на странице <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Доступ закроется на всех Mac.</li>
 <li>Чтобы удалить копию в облаке, сначала отключите библиотеку в приложении на каждом Mac, а затем удалите папку «ornament CC» на Google Диске.</li>
+<li>Чтобы удалить скрытую папку с настройками и ключами API: Google Диск → Настройки → Управление приложениями → ornament CC → Параметры → Удалить скрытые данные приложения.</li>
 </ul>
 <h2>Связь</h2>
 <p>Пишите на адрес, указанный для ornament CC на странице входа Google. Если политика изменится, новая версия появится на этой странице.</p>
